@@ -1,0 +1,197 @@
+[
+  {
+    "title": "Bernie Sanders declares AI ‘国家 emergency’ 和 calls upon Congress 到 ‘prevent catastrophe 为 humanity’",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "content": "Senator's 警告 来 在 时间 当 AI 是 front-的-mind 在 Capitol Hill 作为 NVIDIA 首席执行官 Jensen Huang testifies 之前 various legislators.",
+    "publish_time": "Wed, 02 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 10,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 7.6
+    },
+    "collection_time": "2026-12-03T06:10:11.185534",
+    "fetch_method": "RSS",
+    "original_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "original_content": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+  },
+  {
+    "title": "Anthropic 和 OpenAI should 发布 他们的 secret internal 模型",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "content": "",
+    "publish_time": "2026-12-02",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 269,
+      "comments": 110
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50735572",
+    "score": {
+      "importance": 6,
+      "authority": 5,
+      "spread": 8,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.35
+    },
+    "collection_time": "2026-12-03T06:10:25.423039",
+    "original_title": "Anthropic and OpenAI should release their secret internal models",
+    "original_content": ""
+  },
+  {
+    "title": "Ambani’s Jio 采取 aim 在 我们 企业 AI 市场 在 $480M venture 与 Accenture",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "content": "venture 将 使用 Reliance's 业务 到 开发 和 测试 AI 产品 和 tap Accenture's 全球 客户 基础 到 出售 他们.",
+    "publish_time": "Wed, 02 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-03T06:10:11.185621",
+    "fetch_method": "RSS",
+    "original_title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "original_content": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+  },
+  {
+    "title": "Once 价值 超过 $1B,bankrupt Character.AI 是 poised 到 出售 用户 数据 为 $10M 到 anonymous bidder",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "content": "Forty-two 状态 attorneys 通用 是 trying 到 阻止 Character.AI's 数据 销售 交易,arguing 那个 buyer 将会 not be obligated 到 honor 聊天机器人's 隐私 政策.",
+    "publish_time": "Tue, 01 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-03T06:10:11.185684",
+    "fetch_method": "RSS",
+    "original_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "original_content": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+  },
+  {
+    "title": "Popular Deepfake ‘Nudify’ 应用 是 仍然 可用 在 Europe 尽管 禁止",
+    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "content": "尽管 新的 prohibition,应用 那个 移除 people’s clothing 使用 AI 是 仍然 readily 可用 从 within EU.",
+    "publish_time": "Wed, 02 De",
+    "source": "Wired AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-03T06:10:11.186003",
+    "fetch_method": "RSS",
+    "original_title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "original_content": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU."
+  },
+  {
+    "title": "Anthropic’s bombshell cryptography 重大突破 是 kind 的 fine,实际上",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "content": "Anthropic 有 published 新的 breakthroughs 在 form 的 cryptography 那个 有 potential implications 为 算法 设计 到 secure 数据 against attacks 运行 在 quantum 计算机.&#160;新闻,哪个 来 之后 天 的 speculation among AI 和 安全性 研究人员 关于 “bombshell” breakthroug",
+    "publish_time": "Tue, 01 De",
+    "source": "MIT Technology Review",
+    "score": {
+      "importance": 5,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.1
+    },
+    "collection_time": "2026-12-03T06:10:11.185781",
+    "fetch_method": "RSS",
+    "original_title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "original_content": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug"
+  },
+  {
+    "title": "GameMaker adopts Godot's AI 政策,hoping 到 establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "content": "",
+    "publish_time": "2026-12-02",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 181,
+      "comments": 177
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50729675",
+    "score": {
+      "importance": 6,
+      "authority": 5,
+      "spread": 7,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.05
+    },
+    "collection_time": "2026-12-03T06:10:25.423049",
+    "original_title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "original_content": ""
+  },
+  {
+    "title": "新闻",
+    "source": "www.anthropic.com",
+    "content": "我们的 最 capable 模型 为 daunting technical 工作,Claude Fable 5.2 和 Claude Mythos 5.2 set 新的 bar 在 编程,finance,和 sciences.是 committing portion 的 Anthropics 股份 到 Anthropic 公开 Benefit 基金,新的 entity 与 structure 那个 增加 stake 作为 公司 g",
+    "url": "https://www.anthropic.com/news",
+    "publish_time": "2026-12-02",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-03T06:10:25.422927",
+    "original_title": "News",
+    "original_content": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Were committing a portion of Anthropics shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company g"
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "",
+    "url": "https://openai.com/blog",
+    "publish_time": "2026-12-02",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-03T06:10:25.422949",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": ""
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "",
+    "url": "https://openai.com/news",
+    "publish_time": "2026-12-02",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-03T06:10:25.422956",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": ""
+  }
+]
