@@ -1,0 +1,198 @@
+[
+  {
+    "title": "Bernie Sanders declares AI ‘国家 emergency’ 和 calls upon Congress 到 ‘prevent catastrophe 为 humanity’",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "content": "senator's 警告 来 在 时间 当 AI 是 front 的 mind 在 Capitol Hill 作为 NVIDIA 首席执行官 Jensen Huang testifies 之前 various legislators.",
+    "publish_time": "Wed, 02 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 10,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 7.6
+    },
+    "collection_time": "2026-12-04T09:33:15.970427",
+    "fetch_method": "RSS",
+    "original_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "original_content": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+  },
+  {
+    "title": "Efficient 算法 为 Lifelong Representation 学习 在 Linear Bandits Beyond 任务 Diversity",
+    "url": "https://arxiv.org/abs/2612.02637",
+    "content": "arXiv:2612.02637v1 宣布 Type:新的 Abstract:我们 研究 lifelong 学习 在 linear bandits,哪里 learner 面临 sequence 的 任务 与 shared 功能 extractor.很多 existing 算法 require diversity 的 任务 到 establish Meta-regret guarantees,当 provable 算法 没有 requiri",
+    "publish_time": "Thu, 03 De",
+    "source": "arXiv Machine Learning",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.45
+    },
+    "collection_time": "2026-12-04T09:33:15.971185",
+    "fetch_method": "RSS",
+    "original_title": "Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity",
+    "original_content": "arXiv:2612.02637v1 Announce Type: new \nAbstract: We study lifelong learning in linear bandits, where a learner faces a sequence of tasks with a shared feature extractor. Many existing algorithms require diversity of tasks to establish meta-regret guarantees, while provable algorithms without requiri"
+  },
+  {
+    "title": "重大 piracy 集团 发布 GTA 6 PC (fitgirl-repacks)",
+    "url": "https://www.notebookcheck.net/Major-piracy-group-releases-GTA-6-PC-port-with-smaller-size-in-new-threat-to-Rockstar.1465793.0.html",
+    "content": "",
+    "publish_time": "2026-12-03",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 16,
+      "comments": 6
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50743353",
+    "score": {
+      "importance": 8,
+      "authority": 5,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.35
+    },
+    "collection_time": "2026-12-04T09:33:30.160053",
+    "original_title": "Major piracy group releases GTA 6 PC (fitgirl-repacks)",
+    "original_content": ""
+  },
+  {
+    "title": "Jensen Huang lied 到 Congress 和 should be prosecuted,Warren 表示",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "content": "Senate Banking Committee's top Democrat 表示 她 将会 talk 与 colleagues 关于 referring Huang 到 Justice Department 为 可能 criminal prosecution.",
+    "publish_time": "Fri, 04 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-04T09:33:15.970294",
+    "fetch_method": "RSS",
+    "original_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "original_content": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+    "title": "Huang 解释 为什么 NVIDIA 禁止 Megaspeed 在 June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "content": "NVIDIA 停止 supplying Malaysian 数据中心 operator Megaspeed 与 AI 芯片 在 June 2025 之后 公司 resisted efforts 到 inspect 它的 equipment amid 担忧 关于 芯片 smuggling 到 China,NVIDIA 首席执行官 Jensen Huang 告诉 lawmakers.",
+    "publish_time": "Thu, 03 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-04T09:33:15.970356",
+    "fetch_method": "RSS",
+    "original_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "original_content": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+  },
+  {
+    "title": "Popular Deepfake ‘Nudify’ 应用 是 仍然 可用 在 Europe 尽管 禁止",
+    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "content": "尽管 新的 prohibition,应用 那个 移除 people’s clothing 使用 AI 是 仍然 readily 可用 从 within EU.",
+    "publish_time": "Wed, 02 De",
+    "source": "Wired AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-04T09:33:15.970738",
+    "fetch_method": "RSS",
+    "original_title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "original_content": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU."
+  },
+  {
+    "title": "Sanders Declares 国家 Emergency 在 AI",
+    "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+    "content": "",
+    "publish_time": "2026-12-03",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 57,
+      "comments": 45
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50739428",
+    "score": {
+      "importance": 7,
+      "authority": 5,
+      "spread": 6,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-04T09:33:30.159958",
+    "original_title": "Sanders Declares a National Emergency on AI",
+    "original_content": ""
+  },
+  {
+    "title": "OpenAI reverses Cursor cutoff 之后 新的 交易 与 SpaceX",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "content": "尽管 long 和 rocky history 的 领导者 的 这些 two 公司,OpenAI 有 decided not 到 ditch Cursor 之后 所有.",
+    "publish_time": "Thu, 03 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.05
+    },
+    "collection_time": "2026-12-04T09:33:15.970412",
+    "fetch_method": "RSS",
+    "original_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "original_content": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+  },
+  {
+    "title": "新闻",
+    "source": "www.anthropic.com",
+    "content": "我们的 最 capable 模型 为 daunting technical 工作,Claude Fable 5.2 和 Claude Mythos 5.2 set 新的 bar 在 编程,finance,和 sciences.是 committing portion 的 Anthropics 股份 到 Anthropic 公开 Benefit 基金,新的 entity 与 structure 那个 增加 stake 作为 公司 g",
+    "url": "https://www.anthropic.com/news",
+    "publish_time": "2026-12-03",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-04T09:33:30.159795",
+    "original_title": "News",
+    "original_content": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Were committing a portion of Anthropics shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company g"
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "安全 和 AlignmentDec 3,2026",
+    "url": "https://openai.com/blog",
+    "publish_time": "2026-12-03",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-04T09:33:30.159814",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": "Safety and AlignmentDec 3, 2026"
+  }
+]
