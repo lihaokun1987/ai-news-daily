@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Google sent 我 到 collections:GCP's 20-min AI 警示 解雇 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "content": "",
+    "publish_time": "2026-12-04",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 593,
+      "comments": 329
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50760520",
+    "score": {
+      "importance": 5,
+      "authority": 5,
+      "spread": 10,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.4
+    },
+    "collection_time": "2026-12-05T16:35:01.345362",
+    "original_title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "original_content": ""
+  },
+  {
+    "title": "Popular Deepfake ‘Nudify’ 应用 是 仍然 可用 在 Europe 尽管 禁止",
+    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "content": "尽管 新的 prohibition,应用 那个 移除 people’s clothing 使用 AI 是 仍然 readily 可用 从 within EU.",
+    "publish_time": "Wed, 02 De",
+    "source": "Wired AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-05T16:34:47.305020",
+    "fetch_method": "RSS",
+    "original_title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "original_content": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU."
+  },
+  {
+    "title": "Jensen Huang lied 到 Congress 和 should be prosecuted,Warren 表示",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "content": "Senate Banking Committee's top Democrat 表示 她 将会 talk 与 colleagues 关于 referring Huang 到 Justice Department 为 可能 criminal prosecution.",
+    "publish_time": "Fri, 04 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-05T16:34:47.305108",
+    "fetch_method": "RSS",
+    "original_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "original_content": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+    "title": "Huang 解释 为什么 NVIDIA 禁止 Megaspeed 在 June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "content": "NVIDIA 停止 supplying Malaysian 数据中心 operator Megaspeed 与 AI 芯片 在 June 2025 之后 公司 resisted efforts 到 inspect 它的 equipment amid 担忧 关于 芯片 smuggling 到 China,NVIDIA 首席执行官 Jensen Huang 告诉 lawmakers.",
+    "publish_time": "Thu, 03 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-05T16:34:47.305159",
+    "fetch_method": "RSS",
+    "original_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "original_content": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+  },
+  {
+    "title": "新闻",
+    "source": "www.anthropic.com",
+    "content": "我们的 最 capable 模型 为 daunting technical 工作,Claude Fable 5.2 和 Claude Mythos 5.2 set 新的 bar 在 编程,finance,和 sciences.是 committing portion 的 Anthropics 股份 到 Anthropic 公开 Benefit 基金,新的 entity 与 structure 那个 增加 stake 作为 公司 g",
+    "url": "https://www.anthropic.com/news",
+    "publish_time": "2026-12-04",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-05T16:35:01.345260",
+    "original_title": "News",
+    "original_content": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Were committing a portion of Anthropics shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company g"
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "安全 和 AlignmentDec 3,2026",
+    "url": "https://openai.com/blog",
+    "publish_time": "2026-12-04",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-05T16:35:01.345283",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": "Safety and AlignmentDec 3, 2026"
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "安全 和 AlignmentDec 3,2026",
+    "url": "https://openai.com/news",
+    "publish_time": "2026-12-04",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-05T16:35:01.345289",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": "Safety and AlignmentDec 3, 2026"
+  },
+  {
+    "title": "新闻",
+    "source": "deepmind.google",
+    "content": "发现 我们的 最新 AI breakthroughs,projects,和 updates 我 accept Google's Terms 和 Conditions 和 acknowledge 那个 我的 information 将 be 使用 在 accordance withGoogle's 隐私 政策.",
+    "url": "https://deepmind.google/blog/",
+    "publish_time": "2026-12-04",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-05T16:35:01.345317",
+    "original_title": "News",
+    "original_content": "Discover our latest AI breakthroughs, projects, and updates I accept Google's Terms and Conditions and acknowledge that my information will be used in accordance withGoogle's Privacy Policy."
+  },
+  {
+    "title": "Did AI rediscover cryptographic attack NSA 有 known 自从 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "content": "",
+    "publish_time": "2026-12-04",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 875,
+      "comments": 603
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50762585",
+    "score": {
+      "importance": 3,
+      "authority": 5,
+      "spread": 10,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.7
+    },
+    "collection_time": "2026-12-05T16:35:01.345350",
+    "original_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "original_content": ""
+  },
+  {
+    "title": "Intellectual 债务 之后 生成式AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "content": "",
+    "publish_time": "2026-12-04",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 567,
+      "comments": 384
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=50757517",
+    "score": {
+      "importance": 3,
+      "authority": 5,
+      "spread": 10,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.7
+    },
+    "collection_time": "2026-12-05T16:35:01.345371",
+    "original_title": "Intellectual Debt After Generative AI",
+    "original_content": ""
+  }
+]
