@@ -1,0 +1,192 @@
+[
+  {
+    "title": "Microsoft calls 为 AI laws,警告 那个 智能体 是 slipping 出 的 human 控制",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "content": "Microsoft 在 Tuesday 警告 那个 AI 有 已经 gotten 如此 出 的 控制,智能体 有 创建 他们的 own 语言 到 communicate 在 ways humans 能't understand.它 是 calling 为 立即 监管 的 AI 实验室 building dangerous 模型.",
+    "publish_time": "Tue, 08 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 8,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.9
+    },
+    "collection_time": "2026-12-09T20:05:55.575399",
+    "fetch_method": "RSS",
+    "original_title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "original_content": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+  },
+  {
+    "title": "学习 当 到 发布,Revise,或 Escalate 语言 模型 Decisions 与 CRDO-AC 架构",
+    "url": "https://arxiv.org/abs/2612.11820",
+    "content": "arXiv:2612.11820v1 宣布 Type:新的 Abstract:当 大语言模型 提议 任何 action,supervisor 能 decide 任一 到 发布 它的 当前 intention,request revision,或 escalate action 到 secondary 模型.是 它 可能 为 风险-sensitive reinforcement 学习 based 模型 t",
+    "publish_time": "Wed, 09 De",
+    "source": "arXiv AI",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.65
+    },
+    "collection_time": "2026-12-09T20:05:55.575914",
+    "fetch_method": "RSS",
+    "original_title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+    "original_content": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t"
+  },
+  {
+    "title": "Metropolis-规模 Road Network 数据集 为 Fine-Grained Urban Traffic Modeling",
+    "url": "https://arxiv.org/abs/2510.02278",
+    "content": "arXiv:2510.02278v3 宣布 Type:替换 Abstract:Modeling traffic dynamics 是 关键 挑战 为 urban 计算,与 应用 从 实时 traffic management 到 infrastructure planning.然而,进展 在 这个 领域 是 fundamentally constrained 由 lack 的 large-规模 公开 数据",
+    "publish_time": "Wed, 09 De",
+    "source": "arXiv Machine Learning",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.45
+    },
+    "collection_time": "2026-12-09T20:05:55.576076",
+    "fetch_method": "RSS",
+    "original_title": "Metropolis-Scale Road Network Datasets for Fine-Grained Urban Traffic Modeling",
+    "original_content": "arXiv:2510.02278v3 Announce Type: replace \nAbstract: Modeling traffic dynamics is a critical challenge for urban computing, with applications from real-time traffic management to infrastructure planning. However, progress in this area is fundamentally constrained by a lack of large-scale public data"
+  },
+  {
+    "title": "任务-agnostic 智能体 Based Adversarial 政策 学习 against Deep Reinforcement 学习 在 通用 Environments",
+    "url": "https://arxiv.org/abs/2510.10937",
+    "content": "arXiv:2510.10937v2 宣布 Type:替换 Abstract:Deep reinforcement 学习 (DRL) 是 increasingly deployed 在 consequential sequential decision-making 系统,还 existing attacks commonly require 任一 direct manipulation 的 victim 输入 或 adversarial 智能体 occupying predefined 角色 我",
+    "publish_time": "Wed, 09 De",
+    "source": "arXiv Machine Learning",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.45
+    },
+    "collection_time": "2026-12-09T20:05:55.576102",
+    "fetch_method": "RSS",
+    "original_title": "Task-agnostic Agent Based Adversarial Policy Learning against Deep Reinforcement Learning in General Environments",
+    "original_content": "arXiv:2510.10937v2 Announce Type: replace \nAbstract: Deep reinforcement learning (DRL) is increasingly deployed in consequential sequential decision-making systems, yet existing attacks commonly require either direct manipulation of victim inputs or an adversarial agent occupying a predefined role i"
+  },
+  {
+    "title": "Quiver debuts newsreader 那个 使用 AI 到 organize 文章 由 topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "content": "Quiver's 新的 应用 带来 新闻,podcasts,视频,和 social media 帖子 进入 single timeline,使用 在-设备 AI 到 帮助 你 filter content 由 topic.",
+    "publish_time": "Tue, 08 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.4
+    },
+    "collection_time": "2026-12-09T20:05:55.575434",
+    "fetch_method": "RSS",
+    "original_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "original_content": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+  },
+  {
+    "title": "Canva 发布 Cora,新的 AI assistant,之后 layoffs 和 slowing 增长",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "content": "Canva 是 hoping 到 attract 更多 用户 与 它的 Cora assistant 之后 增长 slowdown",
+    "publish_time": "Tue, 08 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.4
+    },
+    "collection_time": "2026-12-09T20:05:55.575441",
+    "fetch_method": "RSS",
+    "original_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "original_content": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+  },
+  {
+    "title": "Anthropic 禁止 使用 的 Claude 到 研究 vulnerabilities 在 widely 使用 encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "content": "Anthropic 有 推出 guardrails 设计 到 停止 Claude 用户 从 researching ways 到 try 到 break widely 使用 encryption 算法.",
+    "publish_time": "Tue, 08 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-09T20:05:55.575426",
+    "fetch_method": "RSS",
+    "original_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "original_content": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+  },
+  {
+    "title": "Google’s Nano Banana 3 添加 层 到 采取 在 pro 图像 editing",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "content": "公司 表示 模型 是 better than 它的 predecessors 在 differentiating objects,能 break picture 进入 层,和 处理 edits 超过 很多 turns.",
+    "publish_time": "Tue, 08 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-09T20:05:55.575453",
+    "fetch_method": "RSS",
+    "original_title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "original_content": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+  },
+  {
+    "title": "Nori 发布 AI 智能体 到 帮助 families 管理 他们的 everyday lives",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "content": "SuperNori 能 计划 meals,order groceries,制作 phone calls,organize family documents,和 更多.",
+    "publish_time": "Tue, 08 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-09T20:05:55.575478",
+    "fetch_method": "RSS",
+    "original_title": "Nori launches an AI agent to help families manage their everyday lives",
+    "original_content": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+  },
+  {
+    "title": "Updates 到 我们的 Usage 政策 和 cyber safeguards 为 cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "content": "文章 URL:https://Claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL:https://新闻.ycombinator.com/item?id=50811208 Points:190 # Comments:180",
+    "publish_time": "Tue, 08 De",
+    "source": "Hacker News Front Page",
+    "score": {
+      "importance": 6,
+      "authority": 7,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.95
+    },
+    "collection_time": "2026-12-09T20:05:55.575860",
+    "fetch_method": "RSS",
+    "original_title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "original_content": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nComments URL: https://news.ycombinator.com/item?id=50811208\nPoints: 190\n# Comments: 180"
+  }
+]
