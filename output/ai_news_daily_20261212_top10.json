@@ -1,57 +1,34 @@
 [
   {
-    "title": "Two House bills 目标 开放-权重 AI 与 KYC checks 和 权重-发布 禁止",
-    "url": "https://twitter.com/superalesha/status/2130956967006908910",
-    "content": "",
-    "publish_time": "2026-12-10",
-    "source": "Hacker News",
-    "engagement": {
-      "likes": 210,
-      "comments": 191
-    },
-    "hn_discussion": "https://news.ycombinator.com/item?id=50842509",
+    "title": "WhatsApp 是 Launching Scam 警示 工具.这里’s 如何 它 工作",
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "content": "新的 功能 使用 AI running locally 在 设备 到 detect potential scams,temporarily suspend chats,和 提供 alternatives 到 protect 用户.",
+    "publish_time": "Sat, 12 De",
+    "source": "Wired AI",
     "score": {
-      "importance": 9,
-      "authority": 5,
-      "spread": 8,
-      "innovation": 5,
-      "timeliness": 8,
-      "total_score": 7.3999999999999995
-    },
-    "collection_time": "2026-12-11T23:54:39.660161",
-    "original_title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-    "original_content": ""
-  },
-  {
-    "title": "前 产品 chief 在 X 发布 信任 infrastructure 初创公司 called Foil",
-    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "content": "新的 初创公司 寻求 到 帮助 公司 告诉 difference 之间 good 机器人 和 bad 机器人,作为 智能体 increasingly 成为 整合 进入 flow 的 digital life.",
-    "publish_time": "Wed, 09 De",
-    "source": "TechCrunch AI",
-    "score": {
-      "importance": 6,
+      "importance": 8,
       "authority": 8,
       "spread": 5,
       "innovation": 5,
       "timeliness": 6,
-      "total_score": 6.2
+      "total_score": 6.9
     },
-    "collection_time": "2026-12-11T23:54:24.525410",
+    "collection_time": "2026-12-12T23:09:34.540491",
     "fetch_method": "RSS",
-    "original_title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "original_content": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+    "original_title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "original_content": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users."
   },
   {
-    "title": "Dario Amodei 想要 到 destroy 开放 LLMs 通过 TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
     "content": "",
-    "publish_time": "2026-12-10",
+    "publish_time": "2026-12-11",
     "source": "Hacker News",
     "engagement": {
-      "likes": 1197,
-      "comments": 507
+      "likes": 1583,
+      "comments": 876
     },
-    "hn_discussion": "https://news.ycombinator.com/item?id=50852005",
+    "hn_discussion": "https://news.ycombinator.com/item?id=50857431",
     "score": {
       "importance": 3,
       "authority": 5,
@@ -60,31 +37,8 @@
       "timeliness": 8,
       "total_score": 5.9
     },
-    "collection_time": "2026-12-11T23:54:39.660085",
-    "original_title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "original_content": ""
-  },
-  {
-    "title": "是 你的 son 开源 AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "content": "",
-    "publish_time": "2026-12-10",
-    "source": "Hacker News",
-    "engagement": {
-      "likes": 827,
-      "comments": 144
-    },
-    "hn_discussion": "https://news.ycombinator.com/item?id=50848787",
-    "score": {
-      "importance": 3,
-      "authority": 5,
-      "spread": 10,
-      "innovation": 7,
-      "timeliness": 8,
-      "total_score": 5.9
-    },
-    "collection_time": "2026-12-11T23:54:39.660102",
-    "original_title": "Is your son an open source AI hacker?",
+    "collection_time": "2026-12-12T23:09:47.507292",
+    "original_title": "GPT-6.3 Astra",
     "original_content": ""
   },
   {
@@ -101,7 +55,7 @@
       "timeliness": 6,
       "total_score": 5.85
     },
-    "collection_time": "2026-12-11T23:54:24.525486",
+    "collection_time": "2026-12-12T23:09:34.540570",
     "fetch_method": "RSS",
     "original_title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
     "original_content": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO."
@@ -111,7 +65,7 @@
     "source": "www.anthropic.com",
     "content": "我们的 最 capable 模型 为 daunting technical 工作,Claude Fable 5.2 和 Claude Mythos 5.2 set 新的 bar 在 编程,finance,和 sciences.Jared Kaplan 股份 Anthropics pretraining 损失 curve,和 weighs advantages 和 drawbacks 的 使用 损失 到 pace 前沿 AI.我们're publishing joint s",
     "url": "https://www.anthropic.com/news",
-    "publish_time": "2026-12-10",
+    "publish_time": "2026-12-11",
     "score": {
       "importance": 3,
       "authority": 9,
@@ -120,16 +74,16 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-11T23:54:39.660024",
+    "collection_time": "2026-12-12T23:09:47.507228",
     "original_title": "News",
     "original_content": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Jared Kaplan shares Anthropics pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. We're publishing a joint s"
   },
   {
     "title": "OpenAI 新闻 | OpenAI",
     "source": "openai.com",
-    "content": "安全 和 AlignmentDec 9,2026 安全 和 AlignmentDec 3,2026",
+    "content": "安全 和 AlignmentDec 9,2026",
     "url": "https://openai.com/blog",
-    "publish_time": "2026-12-10",
+    "publish_time": "2026-12-11",
     "score": {
       "importance": 3,
       "authority": 9,
@@ -138,16 +92,16 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-11T23:54:39.660040",
+    "collection_time": "2026-12-12T23:09:47.507246",
     "original_title": "OpenAI News | OpenAI",
-    "original_content": "Safety and AlignmentDec 9, 2026 Safety and AlignmentDec 3, 2026"
+    "original_content": "Safety and AlignmentDec 9, 2026"
   },
   {
     "title": "OpenAI 新闻 | OpenAI",
     "source": "openai.com",
-    "content": "安全 和 AlignmentDec 9,2026 安全 和 AlignmentDec 3,2026",
+    "content": "安全 和 AlignmentDec 9,2026",
     "url": "https://openai.com/news",
-    "publish_time": "2026-12-10",
+    "publish_time": "2026-12-11",
     "score": {
       "importance": 3,
       "authority": 9,
@@ -156,16 +110,16 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-11T23:54:39.660044",
+    "collection_time": "2026-12-12T23:09:47.507250",
     "original_title": "OpenAI News | OpenAI",
-    "original_content": "Safety and AlignmentDec 9, 2026 Safety and AlignmentDec 3, 2026"
+    "original_content": "Safety and AlignmentDec 9, 2026"
   },
   {
     "title": "新闻",
     "source": "deepmind.google",
     "content": "发现 我们的 最新 AI breakthroughs,projects,和 updates 我 accept Google's Terms 和 Conditions 和 acknowledge 那个 我的 information 将 be 使用 在 accordance withGoogle's 隐私 政策.",
     "url": "https://deepmind.google/blog/",
-    "publish_time": "2026-12-10",
+    "publish_time": "2026-12-11",
     "score": {
       "importance": 3,
       "authority": 9,
@@ -174,31 +128,62 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-11T23:54:39.660060",
+    "collection_time": "2026-12-12T23:09:47.507267",
     "original_title": "News",
     "original_content": "Discover our latest AI breakthroughs, projects, and updates I accept Google's Terms and Conditions and acknowledge that my information will be used in accordance withGoogle's Privacy Policy."
   },
   {
-    "title": "我们 govt 和 前沿 AI 实验室 plotting 到 kill off 开放-权重 AI 模型?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "content": "",
-    "publish_time": "2026-12-10",
-    "source": "Hacker News",
-    "engagement": {
-      "likes": 851,
-      "comments": 434
-    },
-    "hn_discussion": "https://news.ycombinator.com/item?id=50847856",
+    "title": "OpenAI 宣布 ChatGPT interventions 到 限制 potentially harmful situations",
+    "url": "https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-11",
+    "content": "OpenAI 开发 它的 新的 interventions alongside Moonshot,公司 那个 构建 技术 到 identify 和 disrupt forms 的 abuse 和 violence.",
+    "publish_time": "2026-12-11",
+    "source": "AI News",
     "score": {
-      "importance": 3,
+      "importance": 6,
       "authority": 5,
-      "spread": 10,
+      "spread": 5,
       "innovation": 5,
       "timeliness": 8,
-      "total_score": 5.7
+      "total_score": 5.65
     },
-    "collection_time": "2026-12-11T23:54:39.660095",
-    "original_title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "original_content": ""
+    "collection_time": "2026-12-12T23:09:47.507197",
+    "original_title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "original_content": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence."
+  },
+  {
+    "title": "OpenAI 发布 ChatGPT Wallet,allowing 它的 'dots' AI 智能体 到 制作 purchases 为 用户",
+    "url": "https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-11",
+    "content": "OpenAI 宣布 ChatGPT Wallet,新的 payment 功能 那个 使能 它的 \"dots\" AI 智能体 到 制作 purchases 在 behalf 的 用户.ChatGPT Wallet 将 initially be 可用 到 OpenAI's Pro subscribers 在...",
+    "publish_time": "2026-12-11",
+    "source": "AI News",
+    "score": {
+      "importance": 6,
+      "authority": 5,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.65
+    },
+    "collection_time": "2026-12-12T23:09:47.507222",
+    "original_title": "OpenAI launches ChatGPT Wallet, allowing its 'dots' AI agents to make purchases for users",
+    "original_content": "OpenAI announced ChatGPT Wallet, a new payment feature that enables its \"dots\" AI agents to make purchases on behalf of users. ChatGPT Wallet will initially be available to OpenAI's Pro subscribers in ..."
+  },
+  {
+    "title": "我们的 研究 团队 研究 inner workings 的 AI 模型,stress-测试 他们的 限制,和 track 他们的 效果 在 真实 世界.",
+    "source": "www.anthropic.com",
+    "content": "工作 到 understand 风险 的 AI 模型 和 开发 ways 到 ensure 未来 ones remain helpful,honest,和 harmless.研究 和 monitors 影响 的 AI 系统 在 individuals,公司,和 economies.构建 infrastructure 和 系统 那个 制作 Claude reliable 和 trustworthy.Stress-测试",
+    "url": "https://www.anthropic.com/research",
+    "publish_time": "2026-12-11",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.6
+    },
+    "collection_time": "2026-12-12T23:09:47.507240",
+    "original_title": "Our research teams study the inner workings of AI models, stress-test their limits, and track their effects in the real world.",
+    "original_content": "Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless. Studies and monitors the impact of AI systems on individuals, firms, and economies. Builds the infrastructure and systems that make Claude reliable and trustworthy. Stress-tests A"
   }
 ]
