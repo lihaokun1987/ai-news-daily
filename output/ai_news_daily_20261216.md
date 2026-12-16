@@ -1,6 +1,6 @@
 # AI新闻日报 - 2026-12-15
 
-**采集时间**: 2026-12-16 04:04:46
+**采集时间**: 2026-12-16 20:10:52
 
 **数据来源**: 【RSS优先】TechCrunch、Wired、MIT Technology Review、Ars Technica、Hacker News、arXiv、Hugging Face、The Gradient | Twitter/X、Reddit、OpenAI官方博客、Anthropic官方博客、Google AI官方博客、Meta AI (FAIR) Blog、Microsoft Research Blog、DeepMind、NVIDIA、机器之心、量子位、36氪
 
@@ -18,7 +18,19 @@
 
 ---
 
-### 2. 我 Tried Google’s Nano Banana 3—和 AI’s Editing 时代 是 Officially 这里
+### 2. CoCo-Alpha:Continual Co-Evolving Long-Horizon Agentic 在-政策 Self-Distillation 为 Alpha Mining
+原文: CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 6.45/10
+- **评分明细**: 重要性6 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23219
+- **内容摘要**: arXiv:2612.23219v1 宣布 Type:新的 Abstract:Alpha mining 目标 到 发现 valuable predictive signals 从 financial 市场,还 high dimensionality,时间-varying volatility,heavy-tailed,和 low signal-到-noise ratio 的 市场 制作 它 具有挑战性 到 发现 profitable alphas 那个 remain ef...
+
+---
+
+### 3. 我 Tried Google’s Nano Banana 3—和 AI’s Editing 时代 是 Officially 这里
 原文: I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here
 
 - **来源**: Wired AI
@@ -27,18 +39,6 @@
 - **评分明细**: 重要性6 | 权威性8 | 传播度5 | 创新性5 | 时效性6
 - **原文链接**: https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
 - **内容摘要**: Google’s 最新 图像 模型 lets 你 调整 lighting,separate 层,和 edit 文本 与 surgical 精度—making 它 easier than ever 到 pass off synthetic tweaks 作为 真实 thing....
-
----
-
-### 3. 在 2027,Apple 可以 发布 smart glasses 和 如此 很多 iPhones
-原文: In 2027, Apple could launch smart glasses and so many iPhones
-
-- **来源**: TechCrunch AI
-- **发布时间**: Sun, 13 De
-- **综合评分**: 6.2/10
-- **评分明细**: 重要性6 | 权威性8 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
-- **内容摘要**: Apple 将 mark 20-年 anniversary 的 iPhone 与 barrage 的 新的 产品....
 
 ---
 
@@ -54,30 +54,7 @@
 
 ---
 
-### 5. Brazil's Nubank 将 提供 MCP 服务器 为 AI 智能体
-原文: Brazil's Nubank will provide an MCP server for AI agents
-
-- **来源**: Hacker News
-- **发布时间**: 2026-12-15
-- **综合评分**: 6.05/10
-- **评分明细**: 重要性6 | 权威性5 | 传播度7 | 创新性5 | 时效性8
-- **原文链接**: https://nu-mcp.nubank.com.br/?lang=en
-
----
-
-### 6. Iron Man memes 和 astonishment:首个 反应 是 在 为 Skydive,OpenAI’s ‘game-changer’ 新的 发布
-原文: Iron Man memes and astonishment: The first reactions are in for Skydive, OpenAI’s ‘game-changer’ new release
-
-- **来源**: AI News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.85/10
-- **评分明细**: 重要性6 | 权威性5 | 传播度5 | 创新性7 | 时效性8
-- **原文链接**: https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-15
-- **内容摘要**: OpenAI's Skydive lets 用户 控制 Macs 由 语音.Early 反应 include Iron Man jokes,glowing praise 和 担忧 关于 成本 和 重大 mistakes....
-
----
-
-### 7. 新闻
+### 5. 新闻
 原文: News
 
 - **来源**: www.anthropic.com
@@ -89,7 +66,7 @@
 
 ---
 
-### 8. OpenAI 新闻 | OpenAI
+### 6. OpenAI 新闻 | OpenAI
 原文: OpenAI News | OpenAI
 
 - **来源**: openai.com
@@ -100,7 +77,7 @@
 
 ---
 
-### 9. OpenAI 新闻 | OpenAI
+### 7. OpenAI 新闻 | OpenAI
 原文: OpenAI News | OpenAI
 
 - **来源**: openai.com
@@ -111,7 +88,7 @@
 
 ---
 
-### 10. 新闻
+### 8. 新闻
 原文: News
 
 - **来源**: deepmind.google
@@ -123,87 +100,19 @@
 
 ---
 
-### 11. GPT-6.3 Astra 是 beast 在 视频 creation 和 3D modeling
-原文: GPT-6.3 Astra is a beast at video creation and 3D modeling
-
-- **来源**: Hacker News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.7/10
-- **评分明细**: 重要性3 | 权威性5 | 传播度10 | 创新性5 | 时效性8
-- **原文链接**: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
-
----
-
-### 12. Google revamps Gemini 智能体,OpenAI 揭示 Skydive 作为 AI race heats 上
-原文: Google revamps Gemini agent, OpenAI unveils Skydive as AI race heats up
-
-- **来源**: AI News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.65/10
-- **评分明细**: 重要性6 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-15
-- **内容摘要**: Google upgrades Gemini's AI 智能体 当 OpenAI 发布 Skydive,intensifying race 到 构建 AI assistants 那个 能 perform 任务 autonomously....
-
----
-
-### 13. Cloudflare 宣布 $8.6B 协议 与 Leading AI 公司
-原文: Cloudflare Announces $8.6B Agreement with Leading AI Company
-
-- **来源**: Hacker News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.65/10
-- **评分明细**: 重要性6 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/
-
----
-
-### 14. Haiku OS 禁止 AI,Prompting Board Member Resignation [视频]
-原文: Haiku OS Bans AI, Prompting Board Member Resignation [video]
-
-- **来源**: Hacker News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.65/10
-- **评分明细**: 重要性6 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.youtube.com/watch?v=DwnlVmqi6Pw
-
----
-
-### 15. Haiku OS board member resigns due 到 没有-AI 政策
-原文: Haiku OS board member resigns due to no-AI policy
-
-- **来源**: Hacker News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.65/10
-- **评分明细**: 重要性6 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://gcdnb.pbrd.co/images/aAp3iZlXZkTf.jpg
-
----
-
-### 16. Position:Blueprint 为 Reflect-Abstract-整合 架构 为 智能体 Self-进化 从 Production Failures
-原文: Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures
+### 9. Evidence-Constrained Multi-智能体 框架 Driven 由 LLM 为 Auditable Mechanical 设计 与 封闭-Loop 设计-分析 Verification
+原文: An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.6/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性7 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19200
-- **内容摘要**: arXiv:2612.19200v1 宣布 Type:新的 Abstract:Production AI 智能体 fail regularly 在 multi-步骤 任务,还 最 智能体 frameworks discard failure information 之后 logging 误差.我们 提议 Reflect-Abstract-整合 (RAI) 架构 为 参数-免费 智能体 self-进化 从 production...
+- **原文链接**: https://arxiv.org/abs/2612.22966
+- **内容摘要**: arXiv:2612.22966v1 宣布 Type:新的 Abstract:到 解决 问题 在 applying 大语言模型 (LLM) 智能体 到 long-周期 mechanical 设计,如此 作为 knowledge retrieved via retrieval-augmented 生成 (RAG) not being enforced 作为 computational prerequisites,unreliable representation 的 engin...
 
 ---
 
-### 17. Sphota-240M Technical 报告:Meaning-首个 语言 Modelling 在 Sub-十亿 规模
-原文: Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale
-
-- **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
-- **综合评分**: 5.6/10
-- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性7 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19228
-- **内容摘要**: arXiv:2612.19228v1 宣布 Type:新的 Abstract:我们 现在 Sphota-240M,240-百万-参数 语言 模型 构建 在 premise 那个 meaning should be maintained 作为 explicit,evolving computational 状态 宁愿 than 离开 作为 由-产品 的 令牌 sequence 那个 expresses 它.模型 是 p...
-
----
-
-### 18. 我们的 研究 团队 研究 inner workings 的 AI 模型,stress-测试 他们的 限制,和 track 他们的 效果 在 真实 世界.
+### 10. 我们的 研究 团队 研究 inner workings 的 AI 模型,stress-测试 他们的 限制,和 track 他们的 效果 在 真实 世界.
 原文: Our research teams study the inner workings of AI models, stress-test their limits, and track their effects in the real world.
 
 - **来源**: www.anthropic.com
@@ -215,7 +124,7 @@
 
 ---
 
-### 19. AI
+### 11. AI
 
 - **来源**: blog.google
 - **发布时间**: 2026-12-15
@@ -225,7 +134,7 @@
 
 ---
 
-### 20. 最新 研究 从 Google
+### 12. 最新 研究 从 Google
 原文: The latest research from Google
 
 - **来源**: ai.googleblog.com
@@ -236,7 +145,19 @@
 
 ---
 
-### 21. Download:Teaching 机器人 到 move 和 AI clone economy
+### 13. Introducing AI @ 工作
+原文: Introducing AI @ Work
+
+- **来源**: MIT Technology Review
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/
+- **内容摘要**: 为 更多 than 125 年,我们’ve been writing 关于 ways 技术 是 changing 世界.在 recent 年 那个 有 meant 我们 有 concentrated 很多 的 我们的 注意力 在 AI.我们的 journalism 有 dug 进入 如何 技术 是 being 开发,谁 是 building 它,如何 它 工作,和 什么 效果 它 是 ha...
+
+---
+
+### 14. Download:Teaching 机器人 到 move 和 AI clone economy
 原文: The Download: Teaching robots to move and the AI clone economy
 
 - **来源**: MIT Technology Review
@@ -248,7 +169,7 @@
 
 ---
 
-### 22. AI 教 机器人 到 认为.现在 他们 need 到 学习 到 move.
+### 15. AI 教 机器人 到 认为.现在 他们 need 到 学习 到 move.
 原文: AI taught robots to think. Now they need to learn to move.
 
 - **来源**: MIT Technology Review
@@ -260,7 +181,7 @@
 
 ---
 
-### 23. 我们 可能 be easier 到 clone than 我们 认为
+### 16. 我们 可能 be easier 到 clone than 我们 认为
 原文: We might be easier to clone than we think
 
 - **来源**: MIT Technology Review
@@ -272,7 +193,7 @@
 
 ---
 
-### 24. Doctors 是 getting 付费 $500 小时 到 创建 AI clones 的 themselves
+### 17. Doctors 是 getting 付费 $500 小时 到 创建 AI clones 的 themselves
 原文: Doctors are getting paid $500 an hour to create AI clones of themselves
 
 - **来源**: MIT Technology Review
@@ -284,7 +205,7 @@
 
 ---
 
-### 25. Download:AI’s IVF gamble 和 NVIDIA’s anti-smuggling 计划
+### 18. Download:AI’s IVF gamble 和 NVIDIA’s anti-smuggling 计划
 原文: The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan
 
 - **来源**: MIT Technology Review
@@ -296,7 +217,7 @@
 
 ---
 
-### 26. AI 是 infiltrating IVF.我们 don’t 知道 如果 它’s 实际上 helping.
+### 19. AI 是 infiltrating IVF.我们 don’t 知道 如果 它’s 实际上 helping.
 原文: AI is infiltrating IVF. We don’t know if it’s actually helping.
 
 - **来源**: MIT Technology Review
@@ -308,175 +229,367 @@
 
 ---
 
-### 27. Download:AI doomsday 预测 和 结束 的 gas stations
-原文: The Download: An AI doomsday forecast and the end of gas stations
+### 20. MPMMine Leaderboard:平台 为 systematic evaluation 的 Mathematical 编程 模型 mining 算法
+原文: MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms
 
-- **来源**: MIT Technology Review
-- **发布时间**: Thu, 10 De
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
-- **内容摘要**: 这个 是 今天&#8217;s 版本 的 Download,我们的 weekday newsletter 那个 提供 daily dose 的 什么&#8217;s going 在 在 世界 的 技术.landmark 报告 预测 AI doom 由 2030.我们 checked 如果 它’s 在 track 在 April 2025,AI 未来 Project 发布 “AI 2027,” influential repor...
+- **原文链接**: https://arxiv.org/abs/2612.23039
+- **内容摘要**: arXiv:2612.23039v1 宣布 Type:新的 Abstract:Constraint 收购 和 Mathematical 编程 (MP) 模型 mining 从 领域 knowledge artifacts 有 been 报道 在 ways 那个 是 困难 到 比较 和 reproduce.这个 是 due 到 absence 的 broadly accepted experimental protocols,使用 的...
 
 ---
 
-### 28. 是 它 Culture 或 Numbers?Disentangling Cultural 偏见 从 Numerical Fragility 在 LLM Mathematical 推理
-原文: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning
+### 21. H2MTP:Hierarchical Hyperbolic 学习 与 Predictive Route Contrast 为 Trajectory 预测
+原文: H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23073
+- **内容摘要**: arXiv:2612.23073v1 宣布 Type:新的 Abstract:Predicting 未来 trajectories 从 GPS traces underpins intelligent routing,fleet dispatch,和 traffic 控制.真实-世界 urban mobility observations,然而,是 highly unevenly distributed 在 空间:重大 arterials 是 densely sampled,然而...
+
+---
+
+### 22. Deep Latent 状态 Propagation 为 Autoregressive Transformers
+原文: Deep Latent State Propagation for Autoregressive Transformers
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23076
+- **内容摘要**: arXiv:2612.23076v1 宣布 Type:新的 Abstract:我们 推出 Deep Latent 状态 Propagation (DLSP),翻倍-width Prelude-核心-Coda autoregressive Transformer 那个 passes continuous latent 状态 directly 从 near 输出 的 one 令牌 到 near 输入 的 下一个 alongside causal self-attent...
+
+---
+
+### 23. GaussW:势头 与 Per-权重 步骤 大小 从 权重 Distribution
+原文: GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23077
+- **内容摘要**: arXiv:2612.23077v1 宣布 Type:新的 Abstract:Adaptive optimizers set 每个 权重's 步骤 大小 从 秒-moment estimate 的 它的 gradient.我们 研究 different signal:权重's own position 在 它的 张量.GaussW keeps single 势头 buffer,normalises 势头 到 unit root-mean-squar...
+
+---
+
+### 24. One-Shot Collaborative 学习 via Generative 数据 合成
+原文: One-Shot Collaborative Learning via Generative Data Synthesis
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23079
+- **内容摘要**: arXiv:2612.23079v1 宣布 Type:新的 Abstract:深度学习 requires large volumes 的 训练 数据,哪个 是 经常 distributively 收购 across 边缘 设备,IoT sensors,和 other 数据-generating 或 collecting clients.到 alleviate substantial communication overhead associated 与 repea...
+
+---
+
+### 25. Length 反馈 和 Reversed Sample Rankings 在 Direct Preference Optimization
+原文: Length Feedback and Reversed Sample Rankings in Direct Preference Optimization
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23080
+- **内容摘要**: arXiv:2612.23080v1 宣布 Type:新的 Abstract:甚至 当 它的 输入 distinguish flipped 从 intact preference pairs,Meta-learner 可能 assign 更多 权重 到 flips.我们 observe 这个 reversal 在 direct preference optimization (DPO) 为 summarization 下 injected label noise.Among pairs whose...
+
+---
+
+### 26. Decoupling Sequence Reading 从 目标-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin
+原文: Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23081
+- **内容摘要**: arXiv:2612.23081v1 宣布 Type:新的 Abstract:标准 autoregressive 模型 tie context reading 和 目标 computation 在 one uniform stack,forcing 内存/compute 到 规模 symmetrically 超过 long histories 和 预测 前沿.Homogeneous looped Transformers relax 修复 depth via 权重 re...
+
+---
+
+### 27. 能 权重 editor 仍然 identify 它的 目标 之后 quantization?
+原文: Can a weight editor still identify its target after quantization?
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23086
+- **内容摘要**: arXiv:2612.23086v1 宣布 Type:新的 Abstract:语言 模型 能 keep 每个 测试 答案 之后 compression 当 losing information 特定 editor 需要 到 decide 谁 到 更新.我们 研究 corrections 那个 identify employee 由 上一个 assignment.valid move requires exactly one...
+
+---
+
+### 28. Asymmetric 2D 转换-编程 Autoencoders 为 Low-Compute LLM 权重 Compression
+原文: Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23087
+- **内容摘要**: arXiv:2612.23087v1 宣布 Type:新的 Abstract:Compressing 权重 的 Large 语言 模型 (LLMs) 与 学习 autoencoders promises single tiny shared codec 而是 的 per-层 codebooks 或 heavy 矩阵 factorizations.然而,我们 identify two barriers 那个 限制 naive 权重 autoencoders...
+
+---
+
+### 29. Large 语言 模型 作为 Graph Computational Solvers via Topology-aware Residual 注意力
+原文: Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23088
+- **内容摘要**: arXiv:2612.23088v1 宣布 Type:新的 Abstract:Large 语言 模型 (LLMs) increasingly serve 作为 通用-purpose 推理 engines,还 他们 remain unreliable 在 graph computation 任务 whose 输入 是 discrete,permutation-equivalent,和 algorithmic.我们 提议 TRACER,帖子-训练 framewor...
+
+---
+
+### 30. Subliminal 学习 离开 Traceable Representations 在 MNIST Autoencoders
+原文: Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23168
+- **内容摘要**: arXiv:2612.23168v1 宣布 Type:新的 Abstract:Knowledge distillation 是 widely adopted 技术 那个 允许 我们 到 efficiently 产生 更便宜 但 capable student 模型 从 expensive-到-部署 teacher 模型.然而,这个 能 induce side 效果 哪里 student inherits traits 从 te...
+
+---
+
+### 31. B-PAC:训练 Ten 百万 Logic Gates 没有 真实 Numbers
+原文: B-PAC: Training Ten Million Logic Gates Without Real Numbers
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23184
+- **内容摘要**: arXiv:2612.23184v1 宣布 Type:新的 Abstract:Logic gate networks 运行 快速 在 推理 与 multiplier-免费 bitwise operations,还 训练 他们 typically relies 在 floating-point optimization.Continuous relaxations 能 require tens 的 gigabytes 的 内存 在 百万-gate 规模,然而 很多 ex...
+
+---
+
+### 32. 提示词 Optimization 为 Decision 模型
+原文: Prompt Optimization for Decision Models
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23206
+- **内容摘要**: arXiv:2612.23206v1 宣布 Type:新的 Abstract:Decision 模型 是 LLM APIs 那个 采取 list 的 options,每个 命名 和 short description,和 回报 probability 为 每个 option.与 模型 修复,option 文本 是 什么 用户 能 变化.我们 展示 如何 到 适应 开放 提示词 optimizers 到...
+
+---
+
+### 33. Bundle Within,Hand Off Across:Decision Ownership 为 LLM Kernel Optimization
+原文: Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization
+
+- **来源**: arXiv Machine Learning
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23217
+- **内容摘要**: arXiv:2612.23217v1 宣布 Type:新的 Abstract:LLM 智能体 能 现在 写 GPU kernels,但 每个 的 他们的 optimization 步骤 是 judged 只 由 single 测量 speedup,和 decisions 的 optimization 有 没有 清楚 owners.免费-范围 智能体 mix several 变化 在 one edit,如此 它 是 不清楚 whi...
+
+---
+
+### 34. SkillRefiner:离线 技能 Refinement 从 Historical 智能体 Traces
+原文: SkillRefiner: Offline Skill Refinement from Historical Agent Traces
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19048
-- **内容摘要**: arXiv:2612.19048v1 宣布 Type:新的 Abstract:Large 语言 模型 (LLMs) 是 increasingly 评估 not 只 为 他们的 mathematical 推理 能力 但 也 为 whether 这个 能力 generalizes equitably across cultural contexts.Recent 研究 有 报道 lower mathematical 推理 accur...
+- **原文链接**: https://arxiv.org/abs/2612.22969
+- **内容摘要**: arXiv:2612.22969v1 宣布 Type:新的 Abstract:技能 capture procedural knowledge 那个 帮助 智能体 解决 复杂 任务.Existing 技能-refinement 方法 改进 这些 instructions 由 generating 新的 rollouts 与 candidate 技能,哪个 能 be costly 或 impractical 当 environments 是 not repl...
 
 ---
 
-### 29. 最后 Mile 的 模型 安全:Targeted 模型 Repair
-原文: The Last Mile of Model Safety: Targeted Model Repair
+### 35. Beyond Getting 它 Done:Decoupling 什么 智能体 实现 从 如何 他们 看到 和 Act
+原文: Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19057
-- **内容摘要**: arXiv:2612.19057v1 宣布 Type:新的 Abstract:组织 可能 depend 在 基础 模型 那个 meets 它的 requirements 为 能力,延迟,infrastructure,和 workflow integration,还 fails one bounded behavioral requirement.它 然后 需要 到 correct failed behavior 没有 reopenin...
+- **原文链接**: https://arxiv.org/abs/2612.22981
+- **内容摘要**: arXiv:2612.22981v1 宣布 Type:新的 Abstract:任务 completion 和 visually grounded interface 控制 是 related 但 distinct 目标 为 计算机-使用 智能体.当 智能体 fails 计算机 任务,结果 alone does not reveal whether difficulty lies 在 solving 任务 或 interacting...
 
 ---
 
-### 30. CloudGym:能 AI 智能体 管理 Shared 云 Infrastructure?
-原文: CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?
+### 36. Let Solvers Reason 和 模型 Understand:Proof-Obligation-Guided Bridging
+原文: Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19067
-- **内容摘要**: arXiv:2612.19067v1 宣布 Type:新的 Abstract:Managing 云 infrastructure requires substantial expertise 和 operational effort,motivating 自动化 与 AI 智能体.作为 云 infrastructure 是 inherently shared,云 management 智能体 must coordinate 与 other participants whose actions 能...
+- **原文链接**: https://arxiv.org/abs/2612.22994
+- **内容摘要**: arXiv:2612.22994v1 宣布 Type:新的 Abstract:Neuro-symbolic 方法 aim 到 结合 flexible 语言 理解 的 neural 模型 与 rigorous 推理 的 symbolic solvers.这些 方法 typically 使用 大语言模型 (LLM) 到 翻译 问题 expressed 在 natural la...
 
 ---
 
-### 31. ProSGS:Spatiotemporal Turbulence 生成 via Probabilistic Subgrid-规模 Closure
-原文: ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure
+### 37. Chain-的-认为 Reliance does not Guarantee Monitorability
+原文: Chain-of-Thought Reliance does not Guarantee Monitorability
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19157
-- **内容摘要**: arXiv:2612.19157v1 宣布 Type:新的 Abstract:Existing diffusion-based 方法 为 physical modeling 经常 产生 overly smooth turbulent flow 领域 与 degraded fine-规模 structures.resolved turbulent flow 能 admit 很多 plausible fine-规模 realizations,making 他们的 生成 partic...
+- **原文链接**: https://arxiv.org/abs/2612.22997
+- **内容摘要**: arXiv:2612.22997v1 宣布 Type:新的 Abstract:prevailing hypothesis 在 chain-的-认为 (CoT) monitorability,能力 的 monitor 到 determine whether 模型 是 taking undesirable action,是 那个 模型 是 更多 monitorable 当 working 在 困难 任务.Simply increasing 任务 diffic...
 
 ---
 
-### 32. 发展 和 Empirical Evaluation 的 LLM-Based 评测 支持 系统 为 大学 Mathematics Entrance Examinations
-原文: Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations
+### 38. Contractible Industrial AI:Evidence 和 Conditional Adoption
+原文: Contractible Industrial AI: Evidence and Conditional Adoption
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19215
-- **内容摘要**: arXiv:2612.19215v1 宣布 Type:新的 Abstract:我们 开发 EXAMCHECKER,大语言模型 (LLM)-based 评测 支持 系统 为 mathematics entrance examination 问题.它 divides 评测 进入 阶段,控制 information 可用 到 每个 阶段,和 records 输入,输出,和 executi...
+- **原文链接**: https://arxiv.org/abs/2612.23011
+- **内容摘要**: arXiv:2612.23011v1 宣布 Type:新的 Abstract:AI 得分 alone 是 not 合同.buyer 和 seller must 也 agree 在 哪个 活动 count,什么 proof 是 需要,当 结果 是 最终,和 什么 它 成本 到 check.我们 set 出 Industrial Verification Protocol 那个 修复 活动 universe b...
 
 ---
 
-### 33. 能 多模态 Large 语言 模型 Empathize 与 你?Physiology-Oriented,隐私-Preserving 基准测试 为 Empathy 准确率
-原文: Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy
+### 39. OPTAgent:从 Standalone Solvers 到 Deployment-Aware Solver Ecosystems
+原文: OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19234
-- **内容摘要**: arXiv:2612.19234v1 宣布 Type:新的 Abstract:多模态 large 语言 模型 (MLLMs) 是 increasingly deployed 作为 empathetic 智能体 在 companionship 和 psychological 支持.然而,generating warm 和 supportive 回应 does not necessarily imply accurate 理解 的 如何 person...
+- **原文链接**: https://arxiv.org/abs/2612.23020
+- **内容摘要**: arXiv:2612.23020v1 宣布 Type:新的 Abstract:很多 的 numerical optimization 研究 开发 和 评估 个人 算法 或 solver components within 修复 问题 settings.作为 结果,继续 进展 在 numerical optimization 有 steadily 扩展 toolbox 的 potential solver m...
 
 ---
 
-### 34. Measuring Rare 活动 与 LLM Judges:挑战 和 Practical Mitigations
-原文: Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations
+### 40. 快速 Decisions 像 Jev:Dissecting 系统 One Modeling 为 多模态 Medical 推理
+原文: Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19275
-- **内容摘要**: arXiv:2612.19275v1 宣布 Type:新的 Abstract:Large 平台 使用 LLM judges 和 sampled human 评测 到 monitor rare 活动,但 限制 评测 budgets 能 制作 prevalence estimates 困难 到 interpret.我们 研究 common workflow 那个 得分 traffic 和 评测 samples 的 flagged 和 unflagged ite...
+- **原文链接**: https://arxiv.org/abs/2612.23041
+- **内容摘要**: arXiv:2612.23041v1 宣布 Type:新的 Abstract:很多 medical decisions 是 naturally bounded:selecting among diagnostic alternatives,answering structured clinical questions,或 choosing among predefined findings does not require generating arbitrary 文本.还 现代 视觉-语言 模型 (VLMs)...
 
 ---
 
-### 35. Continual 进化 的 TCR-pMHC binding 预测 与 multi-智能体 virtual dry-wet loop
-原文: Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop
+### 41. 推理 没有 生成:Constraint Solving 与 Frozen Decision 模型 和 Symbolic Controller
+原文: Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19276
-- **内容摘要**: arXiv:2612.19276v1 宣布 Type:新的 Abstract:Predicting T-cell receptor (TCR) 识别 的 peptide-重大 histocompatibility 复杂 (pMHC) 目标 facilitates antigen discovery,vaccine 设计 和 immunotherapy.进展 来 从 进展 在 computational modeling 和 wet-实验室 experiments,ye...
+- **原文链接**: https://arxiv.org/abs/2612.23085
+- **内容摘要**: arXiv:2612.23085v1 宣布 Type:新的 Abstract:最 语言-模型 推理 方法 有 模型 写.我们 询问 如何 far frozen 4B decision 模型,哪个 回报 只 calibrated distribution 超过 caller-supplied options 和 生成 没有 文本,能 解决 multi-步骤 constraint 问题.symboli...
 
 ---
 
-### 36. Restorative Swarming:Decomposing Behavioral Rehabilitation 在 LLM 智能体 Networks
-原文: Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks
+### 42. Subliminal Priming:模型 训练 在 Mixture Preference 数据 是 更多 Susceptible 到 Subliminal Transfer
+原文: Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19277
-- **内容摘要**: arXiv:2612.19277v1 宣布 Type:新的 Abstract:作为 LLM 智能体 increasingly operate 在 multi-智能体 settings 与 限制 oversight 和 没有 single point 的 控制,adversarial 智能体 那个 violate community norms 或 infringe 在 shared infrastructure 创建 governance 问题.Disciplinary 回应...
+- **原文链接**: https://arxiv.org/abs/2612.23123
+- **内容摘要**: arXiv:2612.23123v1 宣布 Type:新的 Abstract:Subliminal 学习 transfers behavioral trait 从 teacher 模型 到 student 模型 通过 semantically unrelated 数据,如此 作为 number sequences,但 transfer typically requires 更多 than 10k 独特 rows 的 数据.我们 询问 whether 这个 数据 cos...
 
 ---
 
-### 37. Silent Miscompilation 和 提示词 Injection 在 LLM-Based Compiler Optimization:案例 研究
-原文: Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study
+### 43. 全球 Fidelity Hides Queue Churn:Evaluating Compressed Tree Ensembles 为 Retrospective Fraud 评测
+原文: Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19294
-- **内容摘要**: arXiv:2612.19294v1 宣布 Type:新的 Abstract:Large 语言 模型 是 increasingly 使用 到 rewrite 代码 inside compilers,哪里 flawed rewrites 仍然 compile 当 silently altering program behavior.Pairing 模型 与 formal checker 是 meant 到 prevent 这个,还 我们 发现 那个 checker appr...
+- **原文链接**: https://arxiv.org/abs/2612.23208
+- **内容摘要**: arXiv:2612.23208v1 宣布 Type:新的 Abstract:Fraud 系统 compress 提升 tree ensembles 到 减少 scoring 成本,但 analysts 能 评测 只 small 一小部分 的 incoming transactions.Compression 是 经常 评估 由 label 协议 或 领域 下 receiver operating characteristic curv...
 
 ---
 
-### 38. 可靠性 为 Analytics 智能体:One-Hop Retrieval,Deterministic Computation,和 Single-Source Truth Maintenance
-原文: Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance
+### 44. Tractable Fragments 的 Topological Temporal Sequences 的 Constant-大小 Moving 地区
+原文: Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19310
-- **内容摘要**: arXiv:2612.19310v1 宣布 Type:新的 Abstract:analytics 智能体 answering questions 超过 业务 metrics 能 fail 在 two ways 那个 matter operationally:它 回报 confidently wrong number,和 它 drifts silently 出 的 correctness 作为 definitions underneath 它 变化.我们 treat 两者 作为 rel...
+- **原文链接**: https://arxiv.org/abs/2612.23274
+- **内容摘要**: arXiv:2612.23274v1 宣布 Type:新的 Abstract:在 这个 论文,我们 focus 在 qualitative temporal sequences 的 topological information 关于 constant-大小 moving 地区 和 在 multi-algebra 框架 从 哪个 它 是 de- fined.我们 开始 由 identifying properties 到 simplify ap- plication 的...
 
 ---
 
-### 39. Automating Auditing Games 的 Sandbagging
-原文: Automating Auditing Games of Sandbagging
+### 45. Tractability 的 Multi-规模 Mereological Relations
+原文: Tractability of Multi-Scale Mereological Relations
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19345
-- **内容摘要**: arXiv:2612.19345v1 宣布 Type:新的 Abstract:LLM 智能体 是 increasingly 提议 作为 way 到 规模 对齐 研究,还 那里 是 很少 evidence 关于 哪个 研究 任务 他们 能 perform reliably.我们 研究 这个 question 与 automated 红-蓝 auditing game 为 evaluation sandbagging 在...
+- **原文链接**: https://arxiv.org/abs/2612.23278
+- **内容摘要**: arXiv:2612.23278v1 宣布 Type:新的 Abstract:在 这个 论文,我们 formalize multi-规模 mereological relations 和 研究 tractability 的 satisfiability decision 为 qualitative constraint networks based 在 如此 relations....
 
 ---
 
-### 40. ReCast:误差-Compensating 权重 Shaping 为 Ultra-Low-Bit Quantization
-原文: ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization
+### 46. 预测 AI Adoption Across U.S.状态
+原文: Forecasting AI Adoption Across U.S. States
 
 - **来源**: arXiv AI
-- **发布时间**: Tue, 15 De
+- **发布时间**: Wed, 16 De
 - **综合评分**: 5.4/10
 - **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://arxiv.org/abs/2612.19368
-- **内容摘要**: arXiv:2612.19368v1 宣布 Type:新的 Abstract:Uniform 权重-只 quantization 以下 4 bits remains 具有挑战性 due 到 mismatch 之间 pretrained 权重 和 coarse quantization grids,compounded 由 quantization 误差 那个 accumulate across Transformer 阻止.我们 推出 ReCast,阻止-w...
+- **原文链接**: https://arxiv.org/abs/2612.23309
+- **内容摘要**: arXiv:2612.23309v1 宣布 Type:新的 Abstract:作为 人工智能 (AI) adoption 扩大 across 领域,理解 哪里 和 如何 adoption occurs 有 成为 重要 研究 和 政策 question.然而,AI adoption 预测 remains 大部分 underexplored,部分 due 到 limite...
 
 ---
 
-### 41. Neuralwatt 表示 它 能 翻倍 推理 capacity 没有 新的 驱动 plants — 这里’s 如何
+### 47. Guarding Agentic Conversations:安全 based Guard 模型 和 Multi-Label 基准测试 为 Realtime 智能体-到-智能体 Traffic
+原文: Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic
+
+- **来源**: arXiv AI
+- **发布时间**: Wed, 16 De
+- **综合评分**: 5.4/10
+- **评分明细**: 重要性3 | 权威性9 | 传播度5 | 创新性5 | 时效性6
+- **原文链接**: https://arxiv.org/abs/2612.23324
+- **内容摘要**: arXiv:2612.23324v1 宣布 Type:新的 Abstract:AI 智能体 increasingly negotiate,delegate 和 transact across organizational 边界,introducing 风险 beyond conventional content 安全.Existing guards primarily judge isolated messages against 修复 harm taxonomies,overlooking contextual vio...
+
+---
+
+### 48. NVIDIA 是 最新 到 挑战 Jev 与 它的 首个 开放 权重 decision 模型
+原文: Nvidia is latest to challenge Jev with its first open weight decision model
+
+- **来源**: TechCrunch AI
+- **发布时间**: Tue, 15 De
+- **综合评分**: 5.35/10
+- **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性7 | 时效性6
+- **原文链接**: https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+- **内容摘要**: 当 很多 的 世界 是 仍然 pondering NVIDIA 首席执行官's 下降 从 grace,它的 employees remain working away,shipping 产品,包括 它的 首个 decision 模型....
+
+---
+
+### 49. 新的 kind 的 cyberattack 是 targeting 编程 智能体
+原文: A new kind of cyberattack is targeting coding agents
+
+- **来源**: TechCrunch AI
+- **发布时间**: Tue, 15 De
+- **综合评分**: 5.35/10
+- **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性7 | 时效性6
+- **原文链接**: https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+- **内容摘要**: virus 工作 由 altering 目标's configuration files,哪个 是 读 每个 时间 AI 智能体 开始 session....
+
+---
+
+### 50. Neuralwatt 表示 它 能 翻倍 推理 capacity 没有 新的 驱动 plants — 这里’s 如何
 原文: Neuralwatt says it can double inference capacity without new power plants — here’s how
 
 - **来源**: TechCrunch AI
@@ -485,113 +598,6 @@
 - **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性7 | 时效性6
 - **原文链接**: https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
 - **内容摘要**: Neuralwatt 有 构建 软件 那个 它 表示 能 let 今天's 数据中心 处理 twice 作为 很多 推理 没有 needing additional 驱动....
-
----
-
-### 42. Google’s 新的 Gemini 智能体 采取 在 Muse 和 Instinct
-原文: Google’s new Gemini agent takes on Muse and Instinct
-
-- **来源**: TechCrunch AI
-- **发布时间**: Mon, 14 De
-- **综合评分**: 5.35/10
-- **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性7 | 时效性6
-- **原文链接**: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
-- **内容摘要**: Google 是 making 新的 Gemini 智能体 可用 到 用户 在 U.S.,Canada,Australia,和 South Korea....
-
----
-
-### 43. RAAISA 2026:Strengthening 全球 collaboration 在 人工智能 和 smart 应用
-原文: RAAISA 2026: Strengthening global collaboration in artificial intelligence and smart applications
-
-- **来源**: AI News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.3/10
-- **评分明细**: 重要性5 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.bing.com/news/search?q=artificial+intelligence+2026-12-15
-- **内容摘要**: Kolkata West Bengal India,December 15 大学 的 Engineering 和 Management UEM,Kolkata,successfully hosted 4th 国际 会议 在 Recent 进展 在 Artificial......
-
----
-
-### 44. 下一个 重大突破 AI 时代 Belongs 到 Harness
-原文: The Next Breakthrough AI Era Belongs To The Harness
-
-- **来源**: AI News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.3/10
-- **评分明细**: 重要性5 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.bing.com/news/search?q=AI+machine+learning+2026-12-15
-- **内容摘要**: 测量 的 AI 科学家 是 not 如何 convincing 它的 hypothesis 声音 但 如何 well 那个 hypothesis survives 测试.......
-
----
-
-### 45. 是 Microsoft 股票 购买 之前 OpenAI's 上市?
-原文: Is Microsoft Stock a Buy Before OpenAI's IPO?
-
-- **来源**: AI News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.3/10
-- **评分明细**: 重要性5 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-15
-- **内容摘要**: ChatGPT maker 是 reportedly aiming 到 去 公开 在 首个 half 的 2027.但 different 报告 可能 matter 更多 到 软件 giant's shareholders....
-
----
-
-### 46. OpenAI 出售 ChatGPT Ads 通过 Chinese 机构 Ahead 的 它的 上市.什么 它 Means 为 Microsoft.
-原文: OpenAI Sells ChatGPT Ads Through Chinese Agencies Ahead of Its IPO. What It Means for Microsoft.
-
-- **来源**: AI News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.3/10
-- **评分明细**: 重要性5 | 权威性5 | 传播度5 | 创新性5 | 时效性8
-- **原文链接**: https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-15
-- **内容摘要**: ChatGPT 是 阻止 在 mainland China,还 three Chinese 机构 是 现在 selling 它的 ads 到 exporters.Microsoft investors shrugged....
-
----
-
-### 47. 询问 HN:如何 do 我 停止 getting dumber
-原文: Ask HN: How do I stop getting dumber
-
-- **来源**: Hacker News
-- **发布时间**: 2026-12-15
-- **综合评分**: 5.3/10
-- **评分明细**: 重要性3 | 权威性5 | 传播度8 | 创新性5 | 时效性8
-- **原文链接**: https://news.ycombinator.com/item?id=50906074
-
----
-
-### 48. ‘Good 为 她的’:Ro’s 首席执行官 表示 Mindy Kaling Should 获得 付费 到 Talk 关于 GLP-1s
-原文: ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s
-
-- **来源**: Wired AI
-- **发布时间**: Tue, 15 De
-- **综合评分**: 5.15/10
-- **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/
-- **内容摘要**: actor caught backlash 为 她的 recent ads 与 telehealth 公司 之后 previously crediting 她的 权重 损失 到 diet 和 exercise.首席执行官 Zach Reitano 表示 她’s courageous....
-
----
-
-### 49. Google’s 最新 AI 模型 Let 我 Strip 我的 Selfie—和 Yank Briefs 下
-原文: Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down
-
-- **来源**: Wired AI
-- **发布时间**: Tue, 15 De
-- **综合评分**: 5.15/10
-- **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
-- **内容摘要**: 与 Google’s Nano Banana 3,我 easily 移除 我的 pants 在 photo,sliding 下 briefs 到 expose part 的 我的 pubic 领域—所有 当 从不 typing single 提示词....
-
----
-
-### 50. Google 采取 在 Meta’s Muse 与 Gemini 智能体
-原文: Google Takes on Meta’s Muse With Gemini Agent
-
-- **来源**: Wired AI
-- **发布时间**: Mon, 14 De
-- **综合评分**: 5.15/10
-- **评分明细**: 重要性3 | 权威性8 | 传播度5 | 创新性5 | 时效性6
-- **原文链接**: https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
-- **内容摘要**: Gemini 智能体 是 免费,lives 在 continuous thread,和 taps 你 在 shoulder 之前 你 询问—marking 结束 的 传统 聊天机器人 时代....
 
 ---
 

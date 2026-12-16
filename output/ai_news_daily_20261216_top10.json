@@ -13,10 +13,29 @@
       "timeliness": 6,
       "total_score": 6.9
     },
-    "collection_time": "2026-12-16T03:53:31.974638",
+    "collection_time": "2026-12-16T19:57:51.416045",
     "fetch_method": "RSS",
     "original_title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
     "original_content": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users."
+  },
+  {
+    "title": "CoCo-Alpha:Continual Co-Evolving Long-Horizon Agentic 在-政策 Self-Distillation 为 Alpha Mining",
+    "url": "https://arxiv.org/abs/2612.23219",
+    "content": "arXiv:2612.23219v1 宣布 Type:新的 Abstract:Alpha mining 目标 到 发现 valuable predictive signals 从 financial 市场,还 high dimensionality,时间-varying volatility,heavy-tailed,和 low signal-到-noise ratio 的 市场 制作 它 具有挑战性 到 发现 profitable alphas 那个 remain ef",
+    "publish_time": "Wed, 16 De",
+    "source": "arXiv Machine Learning",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.45
+    },
+    "collection_time": "2026-12-16T19:57:51.416460",
+    "fetch_method": "RSS",
+    "original_title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+    "original_content": "arXiv:2612.23219v1 Announce Type: new \nAbstract: Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain ef"
   },
   {
     "title": "我 Tried Google’s Nano Banana 3—和 AI’s Editing 时代 是 Officially 这里",
@@ -32,29 +51,10 @@
       "timeliness": 6,
       "total_score": 6.2
     },
-    "collection_time": "2026-12-16T03:53:31.974610",
+    "collection_time": "2026-12-16T19:57:51.416017",
     "fetch_method": "RSS",
     "original_title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
     "original_content": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing."
-  },
-  {
-    "title": "在 2027,Apple 可以 发布 smart glasses 和 如此 很多 iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "content": "Apple 将 mark 20-年 anniversary 的 iPhone 与 barrage 的 新的 产品.",
-    "publish_time": "Sun, 13 De",
-    "source": "TechCrunch AI",
-    "score": {
-      "importance": 6,
-      "authority": 8,
-      "spread": 5,
-      "innovation": 5,
-      "timeliness": 6,
-      "total_score": 6.2
-    },
-    "collection_time": "2026-12-16T03:53:31.974782",
-    "fetch_method": "RSS",
-    "original_title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "original_content": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
   },
   {
     "title": "Download:AI clones 的 doctors 和 not-相当-breakthroughs",
@@ -70,51 +70,10 @@
       "timeliness": 6,
       "total_score": 6.1
     },
-    "collection_time": "2026-12-16T03:53:31.974838",
+    "collection_time": "2026-12-16T19:57:51.416300",
     "fetch_method": "RSS",
     "original_title": "The Download: AI clones of doctors and not-quite-breakthroughs",
     "original_content": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. "
-  },
-  {
-    "title": "Brazil's Nubank 将 提供 MCP 服务器 为 AI 智能体",
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "content": "",
-    "publish_time": "2026-12-15",
-    "source": "Hacker News",
-    "engagement": {
-      "likes": 119,
-      "comments": 58
-    },
-    "hn_discussion": "https://news.ycombinator.com/item?id=50899739",
-    "score": {
-      "importance": 6,
-      "authority": 5,
-      "spread": 7,
-      "innovation": 5,
-      "timeliness": 8,
-      "total_score": 6.05
-    },
-    "collection_time": "2026-12-16T03:53:45.922566",
-    "original_title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "original_content": ""
-  },
-  {
-    "title": "Iron Man memes 和 astonishment:首个 反应 是 在 为 Skydive,OpenAI’s ‘game-changer’ 新的 发布",
-    "url": "https://www.bing.com/news/search?q=ChatGPT+OpenAI+2026-12-15",
-    "content": "OpenAI's Skydive lets 用户 控制 Macs 由 语音.Early 反应 include Iron Man jokes,glowing praise 和 担忧 关于 成本 和 重大 mistakes.",
-    "publish_time": "2026-12-15",
-    "source": "AI News",
-    "score": {
-      "importance": 6,
-      "authority": 5,
-      "spread": 5,
-      "innovation": 7,
-      "timeliness": 8,
-      "total_score": 5.85
-    },
-    "collection_time": "2026-12-16T03:53:45.922414",
-    "original_title": "Iron Man memes and astonishment: The first reactions are in for Skydive, OpenAI’s ‘game-changer’ new release",
-    "original_content": "OpenAI's Skydive lets users control Macs by voice. Early reactions include Iron Man jokes, glowing praise and concerns about costs and major mistakes."
   },
   {
     "title": "新闻",
@@ -130,7 +89,7 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-16T03:53:45.922421",
+    "collection_time": "2026-12-16T19:58:05.053200",
     "original_title": "News",
     "original_content": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Jared Kaplan shares Anthropics pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. We're publishing a joint s"
   },
@@ -148,7 +107,7 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-16T03:53:45.922439",
+    "collection_time": "2026-12-16T19:58:05.053217",
     "original_title": "OpenAI News | OpenAI",
     "original_content": ""
   },
@@ -166,7 +125,7 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-16T03:53:45.922444",
+    "collection_time": "2026-12-16T19:58:05.053223",
     "original_title": "OpenAI News | OpenAI",
     "original_content": ""
   },
@@ -184,8 +143,45 @@
       "timeliness": 8,
       "total_score": 5.8
     },
-    "collection_time": "2026-12-16T03:53:45.922462",
+    "collection_time": "2026-12-16T19:58:05.053240",
     "original_title": "News",
     "original_content": "Discover our latest AI breakthroughs, projects, and updates I accept Google's Terms and Conditions and acknowledge that my information will be used in accordance withGoogle's Privacy Policy."
+  },
+  {
+    "title": "Evidence-Constrained Multi-智能体 框架 Driven 由 LLM 为 Auditable Mechanical 设计 与 封闭-Loop 设计-分析 Verification",
+    "url": "https://arxiv.org/abs/2612.22966",
+    "content": "arXiv:2612.22966v1 宣布 Type:新的 Abstract:到 解决 问题 在 applying 大语言模型 (LLM) 智能体 到 long-周期 mechanical 设计,如此 作为 knowledge retrieved via retrieval-augmented 生成 (RAG) not being enforced 作为 computational prerequisites,unreliable representation 的 engin",
+    "publish_time": "Wed, 16 De",
+    "source": "arXiv AI",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 5.6
+    },
+    "collection_time": "2026-12-16T19:57:51.416470",
+    "fetch_method": "RSS",
+    "original_title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "original_content": "arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engin"
+  },
+  {
+    "title": "我们的 研究 团队 研究 inner workings 的 AI 模型,stress-测试 他们的 限制,和 track 他们的 效果 在 真实 世界.",
+    "source": "www.anthropic.com",
+    "content": "工作 到 understand 风险 的 AI 模型 和 开发 ways 到 ensure 未来 ones remain helpful,honest,和 harmless.研究 和 monitors 影响 的 AI 系统 在 individuals,公司,和 economies.构建 infrastructure 和 系统 那个 制作 Claude reliable 和 trustworthy.Stress-测试",
+    "url": "https://www.anthropic.com/research",
+    "publish_time": "2026-12-15",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.6
+    },
+    "collection_time": "2026-12-16T19:58:05.053211",
+    "original_title": "Our research teams study the inner workings of AI models, stress-test their limits, and track their effects in the real world.",
+    "original_content": "Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless. Studies and monitors the impact of AI systems on individuals, firms, and economies. Builds the infrastructure and systems that make Claude reliable and trustworthy. Stress-tests A"
   }
 ]
