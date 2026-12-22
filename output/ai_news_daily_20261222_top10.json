@@ -1,0 +1,195 @@
+[
+  {
+    "title": "Anthropic 发布 新的 Sonnet 和 Opus 模型 与 增强的 3D 技能",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "content": "Pricing 将 remain same 为 两者 模型.",
+    "publish_time": "Mon, 21 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.4
+    },
+    "collection_time": "2026-12-22T15:08:14.012749",
+    "fetch_method": "RSS",
+    "original_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "original_content": "Pricing will remain the same for both models."
+  },
+  {
+    "title": "Earendil 发布 Pi Roam,开源 agentic operating 系统",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "content": "Earendil,makers 的 编程 harness Pi,有 提高 $25 百万 在 种子 融资 和 发布 Pi Roam,开源 agentic operating 系统.",
+    "publish_time": "Mon, 21 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.4
+    },
+    "collection_time": "2026-12-22T15:08:14.012798",
+    "fetch_method": "RSS",
+    "original_title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "original_content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+  },
+  {
+    "title": "DeepSeek 价格 可能 be causing Anthropic 到 影响 政府 regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "content": "",
+    "publish_time": "2026-12-21",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 442,
+      "comments": 179
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=51000839",
+    "score": {
+      "importance": 6,
+      "authority": 5,
+      "spread": 8,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.35
+    },
+    "collection_time": "2026-12-22T15:08:27.305980",
+    "original_title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "original_content": ""
+  },
+  {
+    "title": "OpenAI 是 loosening restrictions 在 它的 模型 为 cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "content": "Facing 企业 投诉,OpenAI 发布 新的 cybersecurity 模型 设计 到 帮助 defenders patch 他们的 系统 更多 quickly.",
+    "publish_time": "Mon, 21 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-22T15:08:14.012725",
+    "fetch_method": "RSS",
+    "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "original_content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+  },
+  {
+    "title": "OpenAI 想要 合作 为 GPT-Ada,powerful unreleased AI 模型",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "content": "OpenAI 是 soliciting collaborators 到 put powerful unreleased 模型,GPT-Ada,到 测试.",
+    "publish_time": "Mon, 21 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-22T15:08:14.012771",
+    "fetch_method": "RSS",
+    "original_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "original_content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+  },
+  {
+    "title": "Congress 刚刚 采取 AI 芯片 War Against China 进入 它的 Own Hands",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "content": "NVIDIA 首席执行官 Jensen Huang’s affairs galvanized Congress 到 pass sweeping 测量 设计 到 缓慢 China’s 发展 的 高级 AI.",
+    "publish_time": "Mon, 21 De",
+    "source": "Wired AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-22T15:08:14.012878",
+    "fetch_method": "RSS",
+    "original_title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "original_content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+  },
+  {
+    "title": "Claude sabotaged 最新 Strata 发布?",
+    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+    "content": "文章 URL:https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL:https://新闻.ycombinator.com/item?id=50994725 Points:401 # Comments:89",
+    "publish_time": "Mon, 21 De",
+    "source": "Hacker News Best",
+    "score": {
+      "importance": 6,
+      "authority": 7,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.95
+    },
+    "collection_time": "2026-12-22T15:08:14.013537",
+    "fetch_method": "RSS",
+    "original_title": "Claude sabotaged latest Strata release?",
+    "original_content": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235\nComments URL: https://news.ycombinator.com/item?id=50994725\nPoints: 401\n# Comments: 89"
+  },
+  {
+    "title": "Microsoft 首席执行官 blasts AI 实验室 为 creating cybersecurity crisis —然后 cashing 在 在 它",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "content": "在 essay 在 他的 个人 博客 在 Sunday,Satya Nadella admonished AI 实验室,not 刚刚 为 creating 这个 situation,但 为 cashing 在 在 crises 的 他们的 own making.",
+    "publish_time": "Mon, 21 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.85
+    },
+    "collection_time": "2026-12-22T15:08:14.012706",
+    "fetch_method": "RSS",
+    "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "original_content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
+  {
+    "title": "‘Artificial’ Roasts AI’s Creators—和 Sends Dark 警告 关于 它的 危险",
+    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+    "content": "从 他们的 dorky parties 到 他们的 weird walks,movie holds OpenAI 首席执行官 Sam Altman 和 other stakeholders 与 contempt,当 展示 他们的 recklessness.",
+    "publish_time": "Mon, 21 De",
+    "source": "Wired AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.85
+    },
+    "collection_time": "2026-12-22T15:08:14.012890",
+    "fetch_method": "RSS",
+    "original_title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+    "original_content": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness."
+  },
+  {
+    "title": "新闻",
+    "source": "www.anthropic.com",
+    "content": "更多 intelligent 模型 为 编程,分析,和 visual 工作.Claude Opus 5.6 带来 新的 depth 到 复杂 编程,knowledge 工作,和 interactive artifacts,和 Claude Sonnet 5.6 交付 higher 质量 到 everyday 报告,评测,和 bug 修复.我们的 科学家 有 been working 与 Claude 到 sea",
+    "url": "https://www.anthropic.com/news",
+    "publish_time": "2026-12-21",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2026-12-22T15:08:27.305885",
+    "original_title": "News",
+    "original_content": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Our scientists have been working with Claude to sea"
+  }
+]
