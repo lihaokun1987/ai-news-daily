@@ -1,0 +1,196 @@
+[
+  {
+    "title": "政策-Driven Automated 红-Teaming 框架 为 Large 语言 模型",
+    "url": "https://arxiv.org/abs/2612.39937",
+    "content": "arXiv:2612.39937v1 宣布 Type:新的 Abstract:Automated 红-teaming 是 必要 为 LLM 安全,还 最 existing 方法 cover 只 part 的 path 从 安全 政策 到 attack 和 它的 assessment,哪个 制作 方法 困难 到 比较.我们 推出 政策-driven Automated 红-teaming Fr",
+    "publish_time": "Sat, 26 De",
+    "source": "arXiv AI",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.65
+    },
+    "collection_time": "2026-12-26T14:50:20.878625",
+    "fetch_method": "RSS",
+    "original_title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+    "original_content": "arXiv:2612.39937v1 Announce Type: new \nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Fr"
+  },
+  {
+    "title": "Scaling Laws 的 机器学习 会议 Peer 评测",
+    "url": "https://arxiv.org/abs/2612.39915",
+    "content": "arXiv:2612.39915v1 宣布 Type:新的 Abstract:Submissions 到 机器学习 会议 有 grown exponentially 超过 过去 decade.下 这个 increasing strain,如何 well does peer 评测 succeed 在 identifying good 论文 到 accept 和 strong 论文 到 award?我们 答案 这些 questions 与",
+    "publish_time": "Sat, 26 De",
+    "source": "arXiv Machine Learning",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.45
+    },
+    "collection_time": "2026-12-26T14:50:20.878444",
+    "fetch_method": "RSS",
+    "original_title": "Scaling Laws of Machine Learning Conference Peer Review",
+    "original_content": "arXiv:2612.39915v1 Announce Type: new \nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with "
+  },
+  {
+    "title": "能 可扩展性 Laws Extrapolate?Cross-领域 基准测试 的 Retrograde 性能 Curves",
+    "url": "https://arxiv.org/abs/2612.39836",
+    "content": "arXiv:2612.39836v1 宣布 Type:新的 Abstract:可扩展性 laws appear 下 different 命名 across disciplines,从 Amdahl's law 到 interference 模型 在 swarm 机器人技术.这些 traditions remain 大部分 disconnected,特别是 哪里 optimum 是 跟随 由 declining 性能.我们 询问 whet",
+    "publish_time": "Sat, 26 De",
+    "source": "arXiv AI",
+    "score": {
+      "importance": 6,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.45
+    },
+    "collection_time": "2026-12-26T14:50:20.878574",
+    "fetch_method": "RSS",
+    "original_title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+    "original_content": "arXiv:2612.39836v1 Announce Type: new \nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whet"
+  },
+  {
+    "title": "Sam Altman 提议 新的 联邦 机构,表示 AI 安全 ‘requires 注意力 的 联邦 政府’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "content": "\"模型 是 现在 smarter than people 在 一些 重要 ways,\" Altman 写 在 帖子 在 X.",
+    "publish_time": "Wed, 23 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 6,
+      "total_score": 6.4
+    },
+    "collection_time": "2026-12-26T14:50:20.877869",
+    "fetch_method": "RSS",
+    "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "original_content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+    "title": "Congress 刚刚 采取 AI 芯片 War Against China 进入 它的 Own Hands",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "content": "NVIDIA 首席执行官 Jensen Huang’s affairs galvanized Congress 到 pass sweeping 测量 设计 到 缓慢 China’s 发展 的 高级 AI.",
+    "publish_time": "Mon, 21 De",
+    "source": "Wired AI",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2026-12-26T14:50:20.878354",
+    "fetch_method": "RSS",
+    "original_title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "original_content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+  },
+  {
+    "title": "Download:Science’s existential AI crisis 和 right 到 知道",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "content": "这个 是 今天&#8217;s 版本 的 Download,我们的 weekday newsletter 那个 提供 daily dose 的 什么&#8217;s going 在 在 世界 的 技术.如何 AI 是 creating existential crisis 在 science AI 有 swept across science,logging discoveries 和 igniting 担忧 among 一些 研究人员.它的 pr",
+    "publish_time": "Wed, 23 De",
+    "source": "MIT Technology Review",
+    "score": {
+      "importance": 5,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.1
+    },
+    "collection_time": "2026-12-26T14:50:20.878030",
+    "fetch_method": "RSS",
+    "original_title": "The Download: Science’s existential AI crisis and the right to know",
+    "original_content": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr"
+  },
+  {
+    "title": "Neural Fiber Operators:学习 在 Antipodally Symmetric Spherical Fiber 功能",
+    "url": "https://arxiv.org/abs/2612.39812",
+    "content": "arXiv:2612.39812v1 宣布 Type:新的 Abstract:Diffusion MRI (dMRI) 是 关键 non-invasive 技术 为 characterizing white matter integrity.Predicting high angular resolution fiber orientation distribution (FOD) 是 crucial 在 clinical practice.Existing 学习-based 方法 使能 如此 F",
+    "publish_time": "Sat, 26 De",
+    "source": "arXiv Machine Learning",
+    "score": {
+      "importance": 5,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.1
+    },
+    "collection_time": "2026-12-26T14:50:20.878396",
+    "fetch_method": "RSS",
+    "original_title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+    "original_content": "arXiv:2612.39812v1 Announce Type: new \nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such F"
+  },
+  {
+    "title": "开放-source AI backers 是 organizing 为 Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "content": "",
+    "publish_time": "2026-12-25",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 1912,
+      "comments": 692
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=51027595",
+    "score": {
+      "importance": 3,
+      "authority": 5,
+      "spread": 10,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.9
+    },
+    "collection_time": "2026-12-26T14:50:39.541782",
+    "original_title": "Open-source AI backers are organizing for a Washington fight",
+    "original_content": ""
+  },
+  {
+    "title": "Palo Alto Networks 到 收购 Terra 安全性 到 解决 AI 安全性 威胁",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "content": "Palo Alto Networks 表示 purchase 将 帮助 组织 patch 安全性 flaws 之前 AI attackers 能 exploit 他们.",
+    "publish_time": "Wed, 23 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.85
+    },
+    "collection_time": "2026-12-26T14:50:20.877890",
+    "fetch_method": "RSS",
+    "original_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "original_content": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+  },
+  {
+    "title": "Microsoft 首席执行官 blasts AI 实验室 为 creating cybersecurity crisis —然后 cashing 在 在 它",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "content": "在 essay 在 他的 个人 博客 在 Sunday,Satya Nadella admonished AI 实验室,not 刚刚 为 creating 这个 situation,但 为 cashing 在 在 crises 的 他们的 own making.",
+    "publish_time": "Mon, 21 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.85
+    },
+    "collection_time": "2026-12-26T14:50:20.877990",
+    "fetch_method": "RSS",
+    "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "original_content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  }
+]
