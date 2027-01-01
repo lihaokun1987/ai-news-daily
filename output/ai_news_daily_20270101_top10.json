@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Agentic Resource Discovery 1.0 和 Banyan:Connecting 智能体 到 世界's 开放 数据",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "content": "",
+    "publish_time": "Wed, 30 De",
+    "source": "Hugging Face Blog",
+    "score": {
+      "importance": 6,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 6.2
+    },
+    "collection_time": "2027-01-01T15:44:26.305243",
+    "fetch_method": "RSS",
+    "original_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "original_content": ""
+  },
+  {
+    "title": "California outlaws 免费 AI 工具 那个 赢得't tag 你的 pictures",
+    "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+    "content": "",
+    "publish_time": "2026-12-31",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 192,
+      "comments": 99
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=51129875",
+    "score": {
+      "importance": 6,
+      "authority": 5,
+      "spread": 7,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 6.05
+    },
+    "collection_time": "2027-01-01T15:44:43.249940",
+    "original_title": "California outlaws free AI tools that won't tag your pictures",
+    "original_content": ""
+  },
+  {
+    "title": "ChatGPT Desktop uploads 本地 代码 与 训练 和 analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "content": "",
+    "publish_time": "2026-12-31",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 1380,
+      "comments": 482
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=51133672",
+    "score": {
+      "importance": 3,
+      "authority": 5,
+      "spread": 10,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.9
+    },
+    "collection_time": "2027-01-01T15:44:43.249897",
+    "original_title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "original_content": ""
+  },
+  {
+    "title": "Trump 警告 Republicans 那个 芯片 export bill 将会 制作 attack 在 Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "content": "message sent 在 behalf 的 President Donald Trump reportedly 警告 congressional Republicans 那个 新的 芯片 export 控制 “可以 结束 上,literally,在 世界 War III.\"",
+    "publish_time": "Sun, 27 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.85
+    },
+    "collection_time": "2027-01-01T15:44:26.305005",
+    "fetch_method": "RSS",
+    "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "original_content": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+  },
+  {
+    "title": "Asia-Pacific 结束 2026 在 high cyber 警示",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "content": "Asia 结束 2026 在 high cyber 警示 作为 suspected AI-assisted attack 达到 China’s payment 领域 和 string 的 数据 breaches puts millions 的 people’s 个人 information 在 风险 across 地区.",
+    "publish_time": "Sun, 27 De",
+    "source": "TechCrunch AI",
+    "score": {
+      "importance": 5,
+      "authority": 8,
+      "spread": 5,
+      "innovation": 5,
+      "timeliness": 6,
+      "total_score": 5.85
+    },
+    "collection_time": "2027-01-01T15:44:26.305025",
+    "fetch_method": "RSS",
+    "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+    "original_content": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+  },
+  {
+    "title": "新闻",
+    "source": "www.anthropic.com",
+    "content": "更多 intelligent 模型 为 编程,分析,和 visual 工作.Claude Opus 5.6 带来 新的 depth 到 复杂 编程,knowledge 工作,和 interactive artifacts,和 Claude Sonnet 5.6 交付 higher 质量 到 everyday 报告,评测,和 bug 修复.我们的 科学家 有 been working 与 Claude 到 sea",
+    "url": "https://www.anthropic.com/news",
+    "publish_time": "2026-12-31",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2027-01-01T15:44:43.249829",
+    "original_title": "News",
+    "original_content": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes. Our scientists have been working with Claude to sea"
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "安全 和 AlignmentDec 23,2026 安全 和 AlignmentDec 22,2026",
+    "url": "https://openai.com/blog",
+    "publish_time": "2026-12-31",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2027-01-01T15:44:43.249846",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": "Safety and AlignmentDec 23, 2026 Safety and AlignmentDec 22, 2026"
+  },
+  {
+    "title": "OpenAI 新闻 | OpenAI",
+    "source": "openai.com",
+    "content": "安全 和 AlignmentDec 23,2026 安全 和 AlignmentDec 22,2026",
+    "url": "https://openai.com/news",
+    "publish_time": "2026-12-31",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2027-01-01T15:44:43.249854",
+    "original_title": "OpenAI News | OpenAI",
+    "original_content": "Safety and AlignmentDec 23, 2026 Safety and AlignmentDec 22, 2026"
+  },
+  {
+    "title": "新闻",
+    "source": "deepmind.google",
+    "content": "发现 我们的 最新 AI breakthroughs,projects,和 updates 我 accept Google's Terms 和 Conditions 和 acknowledge 那个 我的 information 将 be 使用 在 accordance withGoogle's 隐私 政策.",
+    "url": "https://deepmind.google/blog/",
+    "publish_time": "2026-12-31",
+    "score": {
+      "importance": 3,
+      "authority": 9,
+      "spread": 5,
+      "innovation": 7,
+      "timeliness": 8,
+      "total_score": 5.8
+    },
+    "collection_time": "2027-01-01T15:44:43.249865",
+    "original_title": "News",
+    "original_content": "Discover our latest AI breakthroughs, projects, and updates I accept Google's Terms and Conditions and acknowledge that my information will be used in accordance withGoogle's Privacy Policy."
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "content": "",
+    "publish_time": "2026-12-31",
+    "source": "Hacker News",
+    "engagement": {
+      "likes": 851,
+      "comments": 602
+    },
+    "hn_discussion": "https://news.ycombinator.com/item?id=51134890",
+    "score": {
+      "importance": 3,
+      "authority": 5,
+      "spread": 10,
+      "innovation": 5,
+      "timeliness": 8,
+      "total_score": 5.7
+    },
+    "collection_time": "2027-01-01T15:44:43.249906",
+    "original_title": "Claude Sift Beacon Evidence",
+    "original_content": ""
+  }
+]
